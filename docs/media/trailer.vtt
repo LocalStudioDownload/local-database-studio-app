@@ -20,7 +20,11 @@ Move to the next set of records in Explorer.
 Build Queries Visually
 Follow joins between the source tables of a saved query.
 
-00:00:20.000 --> 00:00:28.000
+00:00:20.000 --> 00:00:22.000
+Go to Row 5,000,000
+Seek to the last page of the SQLite Orders table.
+
+00:00:22.000 --> 00:00:28.000
 Five Million SQLite Orders
 670.5 ms median file open · 1.0 ms median 50-row read.
 

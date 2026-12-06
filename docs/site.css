@@ -35,7 +35,7 @@ p { color: var(--muted); }
 .brand { color: #faf5ff; font-weight: 750; display: inline-flex; align-items: center; gap: .62rem; text-decoration: none; }
 .brand img { border-radius: 6px; }
 .hero { background: radial-gradient(ellipse at 80% 20%, #30213c, transparent 67%), #1a1423; border-bottom: 1px solid var(--border); }
-.hero-layout { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); align-items: center; gap: clamp(1.3rem, 4vw, 3.2rem); padding-block: clamp(2.8rem, 7vw, 6.6rem); }
+.hero-layout { display: grid; grid-template-columns: minmax(0,.76fr) minmax(0,1.24fr); align-items: center; gap: clamp(1.3rem, 4vw, 3.2rem); padding-block: clamp(2.25rem, 5.65vw, 5.3rem); }
 .hero-copy { display: grid; gap: .96rem; }
 .eyebrow { color: var(--purple); font-size: .92rem; font-weight: 710; }
 .lead { color: var(--muted); font-size: clamp(1.02rem, 1.65vw, 1.27rem); max-width: 65ch; }
@@ -46,6 +46,7 @@ p { color: var(--muted); }
 .button.secondary:hover { background: #38294a; }
 .small { color: var(--soft); font-size: .89rem; }
 .hero-shot img, .feature-image img, .gallery img, video { width: 100%; border: 1px solid #5e4a74; border-radius: .84rem; background: #191422; }
+.hero-shot a { display: block; border-radius: .84rem; }.hero-shot a:hover img { border-color: var(--purple); }
 .hero-shot img { box-shadow: 0 19px 64px #0c0912a8; }
 .hero-shot figcaption { margin-top: .64rem; color: var(--soft); font-size: .86rem; }
 .block { padding-top: clamp(1.7rem, 4vw, 3.35rem); scroll-margin-top: 1rem; }
@@ -68,7 +69,7 @@ video + .links { margin-top: .85rem; }
 details { margin-top: .8rem; color: var(--muted); }
 summary { cursor: pointer; }
 .gallery { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; margin-top: 1rem; }
-.gallery img { aspect-ratio: 2.08; object-fit: cover; }
+.gallery img { aspect-ratio: 16 / 9; object-fit: cover; }
 .gallery a:hover img { border-color: var(--purple); }
 .gallery figcaption { margin-top: .43rem; display: grid; gap: .2rem; font-size: .92rem; }
 .gallery span { color: var(--muted); }
