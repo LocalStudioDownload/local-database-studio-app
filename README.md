@@ -1,12 +1,80 @@
 # Local Database Studio
 
-**Explore. Design. Export.**
+**Open Your Database Files.**
 
-Open local database files, inspect records, build queries visually, and export compatible data from one browser workspace. Free, local-first software in a single offline HTML file.
+Open SQL Server, PostgreSQL, MySQL, MariaDB, Oracle Database, MongoDB, Microsoft Access, SQLite, and DuckDB files or supported dumps. You can also open CSV and TSV files, JSON and JSON Lines files, and Microsoft Excel workbooks.
 
 [Download LocalDatabaseStudio.html](https://github.com/LocalStudioDownload/local-database-studio-app/releases/download/2026.12.06/LocalDatabaseStudio.html) · [Product Showcase](https://localstudiodownload.github.io/local-database-studio-app/) · [Official Website](https://localdatabasestudio.com/) · [Feedback](https://github.com/LocalStudioDownload/local-database-studio-app/issues/new/choose)
 
-[![Local Database Studio animated product demonstration](docs/media/readme-demo.gif)](https://localstudiodownload.github.io/local-database-studio-app/#demo)
+## Screenshots
+
+### Open a Data File
+
+The first screen shows all 12 supported input formats and lets you browse, drop in a file, or try the sample.
+
+[![Open a Data File](docs/media/open-data-file.jpg)](docs/media/open-data-file.jpg)
+
+[Explore Records](#explore-records) · [Visual Query Designer](#visual-query-designer) · [Export a Database](#export-a-database)
+
+### Explore Records
+
+Open a table, inspect columns and records, and page through the Harborline Orders data.
+
+[![Explore Records](docs/media/orders-grid.jpg)](docs/media/orders-grid.jpg)
+
+### Visual Query Designer
+
+See how Orders, Customers, and SalesReps connect and choose the columns to return.
+
+[![Visual Query Designer](docs/media/designer-query-layout.jpg)](docs/media/designer-query-layout.jpg)
+
+### Inspect the Generated SQL
+
+Read the SQL beside the selected columns and joins.
+
+[![Inspect the Generated SQL](docs/media/designer-query-sql.jpg)](docs/media/designer-query-sql.jpg)
+
+### Review Query Results
+
+Run the saved query and inspect its output from the Designer.
+
+[![Review Query Results](docs/media/designer-query-results.jpg)](docs/media/designer-query-results.jpg)
+
+### Table Designer
+
+Review the Orders columns, data types, and primary key.
+
+[![Table Designer](docs/media/designer-orders-table.jpg)](docs/media/designer-orders-table.jpg)
+
+### Relationship Designer
+
+Trace the foreign key from Orders to Customers.
+
+[![Relationship Designer](docs/media/designer-foreign-key.jpg)](docs/media/designer-foreign-key.jpg)
+
+### View Designer
+
+Inspect the source tables and SQL for the saved Open Orders view.
+
+[![View Designer](docs/media/designer-saved-view.jpg)](docs/media/designer-saved-view.jpg)
+
+### Export a Database
+
+Select the database objects and a supported destination format.
+
+[![Export a Database](docs/media/export-workspace.jpg)](docs/media/export-workspace.jpg)
+
+### Local Security Check
+
+Check the local protections while the populated Orders grid is open.
+
+[![Local Security Check](docs/media/local-security.jpg)](docs/media/local-security.jpg)
+
+## Product Demonstration
+
+[![Local Database Studio walkthrough](docs/media/readme-demo.gif)](https://localstudiodownload.github.io/local-database-studio-app/#demo)
+
+[Watch the Full Walkthrough](https://localstudiodownload.github.io/local-database-studio-app/#demo)
 
 ## Five Million SQLite Orders
 
