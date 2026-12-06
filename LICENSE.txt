@@ -1,0 +1,440 @@
+Open Technology Movement Public License (OTMPL)
+
+License Configuration
+
+LICENSE_NAME       = Open Technology Movement Public License
+LICENSE_IDENTIFIER = LicenseRef-OTMPL-1.0
+LICENSE_VERSION    = 1.0
+LICENSE_DATE       = 2026-12-04
+
+LICENSOR           = OpenTechnologyMovement.org
+LICENSOR_URL       = https://OpenTechnologyMovement.org
+
+PRODUCT_NAME       = Local Database Studio
+PRODUCT_URL        = https://LocalDatabaseStudio.com
+PRODUCT_VERSION    = All versions released under this License
+
+COPYRIGHT_YEARS    = 2026
+COPYRIGHT_HOLDER   = OpenTechnologyMovement.org
+
+LICENSEE           = Any individual or entity exercising rights granted under this License
+
+Copyright © 2026 OpenTechnologyMovement.org. All rights reserved except as expressly granted under this License.
+
+License at a Glance
+
+✓ You Are Allowed To
+
+Activity                                           Permission
+
+Download and use for free                          ✓ Allowed
+Use for personal purposes                          ✓ Allowed
+Use internally within a business                   ✓ Allowed
+Use for education and research                     ✓ Allowed
+Use within nonprofit organizations                 ✓ Allowed
+Inspect and study the source code                  ✓ Allowed
+Modify and improve the software                    ✓ Allowed
+Create forks and derivative works                  ✓ Allowed
+Share and redistribute for free                    ✓ Allowed
+Use independently generated outputs commercially   ✓ Allowed
+Accept unconditional voluntary donations           ✓ Allowed
+
+✗ You Are Not Allowed To
+
+Activity                                           Permission
+
+Sell or resell the software                        ✗ Prohibited
+Sell modified versions                             ✗ Prohibited
+Incorporate into paid products                     ✗ Prohibited
+Include in paid software bundles                   ✗ Prohibited
+Offer as a paid hosted service or SaaS             ✗ Prohibited
+Charge subscription or access fees                 ✗ Prohibited
+Create paid or premium editions                    ✗ Prohibited
+Monetize through advertising                       ✗ Prohibited
+Sell product-specific support or services          ✗ Prohibited
+Remove original copyright or attribution           ✗ Prohibited
+Claim ownership of the original software           ✗ Prohibited
+Impersonate the original publisher                 ✗ Prohibited
+Redistribute under different license terms         ✗ Prohibited
+
+Our Guiding Principle
+
+Use it. Study it. Modify it. Improve it. Share it. Keep it free.
+
+Technology should empower humanity, not create unnecessary financial barriers.
+
+This summary is provided for convenience. The complete license terms govern all permissions, conditions, restrictions, and exceptions.
+
+Section 1. Purpose and Philosophy
+
+This License is established to promote the accessibility, advancement, transparency, and responsible development of technology for the benefit of humanity.
+
+The PRODUCT is made available to individuals, communities, educational institutions, researchers, nonprofit organizations, businesses, governments, and other entities to encourage learning, innovation, collaboration, and technological advancement.
+
+The LICENSOR believes that technology should empower humanity and that access to technology should not be unnecessarily restricted by financial barriers.
+
+This License provides broad rights to access, use, study, modify, and freely redistribute the PRODUCT while protecting it from unauthorized commercialization, proprietary appropriation, and misrepresentation of ownership.
+
+Section 2. Definitions
+
+For purposes of this License, the following definitions apply:
+
+LICENSOR: The party identified as LICENSOR in the License Configuration, acting within the scope of the intellectual property rights it owns or is authorized to license.
+
+LICENSEE: Any individual, organization, corporation, institution, government agency, or other entity exercising rights granted under this License.
+
+PRODUCT: The software identified as Local Database Studio in the License Configuration, including its original source code, executable code, documentation, interfaces, designs, assets, and associated materials to the extent covered by the LICENSOR's rights.
+
+LICENSE: This document, including its License Configuration, terms, conditions, permissions, and restrictions.
+
+DERIVATIVE WORK: Any modification, adaptation, translation, extension, fork, port, transformation, or other work incorporating copyright-protected portions of the PRODUCT.
+
+SOURCE CODE: The preferred human-readable form of the PRODUCT or DERIVATIVE WORK for making modifications.
+
+DISTRIBUTION: Making the PRODUCT or a DERIVATIVE WORK available to another individual or entity through any physical, electronic, hosted, networked, or other distribution method.
+
+COMMERCIALIZATION: The sale, licensing for compensation, monetization, rental, subscription-based distribution, paid integration, or other exploitation of the PRODUCT or a DERIVATIVE WORK for direct or indirect revenue, as further defined in Section 5.
+
+Section 3. Grant of License
+
+Subject to compliance with all terms and conditions of this License, the LICENSOR grants the LICENSEE a worldwide, royalty-free, non-exclusive, non-transferable license to:
+
+a. Download, install, access, and execute the PRODUCT.
+
+b. Use the PRODUCT without payment of licensing fees.
+
+c. Inspect, study, analyze, and learn from the SOURCE CODE.
+
+d. Copy and reproduce the PRODUCT.
+
+e. Modify, adapt, customize, extend, and improve the PRODUCT.
+
+f. Create DERIVATIVE WORKS and independent forks of the PRODUCT.
+
+g. Translate or port the PRODUCT to other programming languages, operating systems, platforms, or environments.
+
+h. Freely distribute the PRODUCT and DERIVATIVE WORKS in accordance with this License.
+
+i. Use the PRODUCT for personal, educational, scientific, research, humanitarian, governmental, nonprofit, and permitted internal business purposes.
+
+j. Contribute improvements, corrections, enhancements, and documentation to the PRODUCT.
+
+These permissions remain effective for the duration of the applicable intellectual property rights, provided the LICENSEE complies with this License.
+
+Section 4. Permitted Internal Business Use
+
+Businesses, corporations, professional organizations, and other commercial entities may use the PRODUCT internally without payment of licensing fees.
+
+Permitted internal use includes:
+
+a. Internal operations and administration.
+
+b. Software development and testing.
+
+c. Database management and analysis.
+
+d. Employee training and education.
+
+e. Internal research and development.
+
+f. Internal productivity and workflow improvements.
+
+g. Processing and managing the LICENSEE's own information and systems.
+
+The LICENSEE may use the PRODUCT as an internal tool in the ordinary course of business, including activities that indirectly contribute to business productivity or profitability.
+
+The LICENSEE may also use, distribute, and sell independently created outputs generated through ordinary use of the PRODUCT, provided those outputs do not incorporate protected portions of the PRODUCT itself.
+
+Internal business use does not authorize the LICENSEE to sell, commercially distribute, commercially host, or incorporate the PRODUCT into a paid product or service.
+
+Section 5. Commercialization Restrictions
+
+Without separate, express written authorization from the LICENSOR, the LICENSEE shall not:
+
+a. Sell, resell, rent, lease, or otherwise provide the PRODUCT or any DERIVATIVE WORK in exchange for compensation.
+
+b. Incorporate the PRODUCT or any protected portion of its SOURCE CODE into a commercial product offered for payment.
+
+c. Include the PRODUCT or a DERIVATIVE WORK as part of a paid software bundle.
+
+d. Offer the PRODUCT or a DERIVATIVE WORK through a paid subscription, membership, or licensing arrangement.
+
+e. Operate the PRODUCT or a DERIVATIVE WORK as a paid Software-as-a-Service, Platform-as-a-Service, hosted application, managed service, or similar commercial offering.
+
+f. Require payment to access, download, activate, unlock, or use the PRODUCT or any DERIVATIVE WORK.
+
+g. Create paid, premium, professional, enterprise, or otherwise monetized editions of the PRODUCT or any DERIVATIVE WORK.
+
+h. Monetize access to the PRODUCT or a DERIVATIVE WORK through advertising, sponsorship arrangements, mandatory donations, affiliate requirements, or other revenue-generating mechanisms tied to its availability or use.
+
+i. Distribute the PRODUCT as a free component of a paid offering when the PRODUCT contributes functionality or value to that paid offering.
+
+j. Sell access to an application programming interface, integration, automated service, or hosted functionality substantially dependent upon the PRODUCT.
+
+k. Charge for customization, installation, hosting, maintenance, or support services specifically marketed for the PRODUCT or a DERIVATIVE WORK.
+
+l. Rebrand, white-label, or otherwise disguise the PRODUCT for unauthorized commercial distribution.
+
+m. Circumvent these restrictions through subsidiaries, affiliates, contractors, intermediaries, bundling arrangements, or alternative distribution structures.
+
+These restrictions apply equally to original, modified, translated, compiled, adapted, hosted, and repackaged versions of the PRODUCT.
+
+Unconditional voluntary donations that do not affect access, functionality, availability, or licensing rights are permitted.
+
+Ordinary employee compensation for permitted internal use, development, or maintenance does not constitute prohibited commercialization.
+
+Section 6. Modification and Derivative Works
+
+The LICENSEE may modify the PRODUCT and create DERIVATIVE WORKS, subject to the following conditions:
+
+a. DERIVATIVE WORKS must remain subject to this License when distributed.
+
+b. Original copyright, licensing, and attribution notices must be preserved.
+
+c. Modified versions must clearly identify themselves as modified versions.
+
+d. Modifications must not falsely imply that they were created, approved, certified, or endorsed by the LICENSOR.
+
+e. The LICENSEE may identify itself as the author of its original modifications but may not claim ownership or authorship of the original PRODUCT.
+
+f. DERIVATIVE WORKS may not be distributed under terms that remove or weaken the protections established by this License.
+
+g. Distributed DERIVATIVE WORKS must remain freely available under this License.
+
+h. Private modifications are permitted and do not require public disclosure unless the modified PRODUCT is distributed.
+
+The LICENSEE retains ownership of its independently created contributions, subject to the licensing obligations applicable to distributed DERIVATIVE WORKS.
+
+Section 7. Source Code Availability
+
+Whenever the LICENSEE distributes the PRODUCT or a DERIVATIVE WORK, the corresponding SOURCE CODE must be made available to recipients without charge.
+
+The SOURCE CODE must include the materials reasonably necessary to inspect, modify, and reproduce the distributed version, excluding independently licensed tools, standard system components, and materials that the LICENSEE is not legally authorized to distribute.
+
+SOURCE CODE may be provided directly with the distribution or through a clearly identified, freely accessible download location.
+
+The LICENSEE shall not intentionally obfuscate, encrypt, conceal, or otherwise restrict access to the corresponding SOURCE CODE for the purpose of preventing recipients from exercising their rights under this License.
+
+Section 8. Attribution Requirements
+
+All distributions of the PRODUCT and DERIVATIVE WORKS must preserve appropriate attribution to the LICENSOR and COPYRIGHT_HOLDER.
+
+Attribution must include:
+
+a. The original copyright notice.
+
+b. Identification of the LICENSOR.
+
+c. https://OpenTechnologyMovement.org.
+
+d. Identification of the original PRODUCT.
+
+e. A complete copy of this License.
+
+Where the PRODUCT or DERIVATIVE WORK includes a graphical user interface, attribution must be reasonably accessible through an About section, Credits section, License section, or equivalent location.
+
+For software without a graphical user interface, attribution must be included in the accompanying documentation, licensing information, or other reasonably accessible location.
+
+The LICENSEE shall not remove, conceal, falsify, or materially misrepresent the required attribution.
+
+Additional attribution for contributors and authors of modifications is permitted, provided it does not replace or diminish the required original attribution.
+
+Section 9. Ownership and Intellectual Property
+
+The PRODUCT is licensed, not sold.
+
+All intellectual property rights in the original PRODUCT remain with their respective lawful owners.
+
+Nothing in this License transfers ownership of the PRODUCT, SOURCE CODE, original designs, documentation, branding, or other protected materials to the LICENSEE.
+
+The LICENSEE shall not claim exclusive ownership of the original PRODUCT or attempt to prevent other authorized recipients from exercising rights granted under this License.
+
+All rights not expressly granted under this License are reserved by their respective lawful owners.
+
+Section 10. Branding and Trademark Protection
+
+This License does not grant ownership of, or unrestricted permission to use, any trademarks, service marks, logos, domain names, product names, or other brand identifiers belonging to the LICENSOR.
+
+The LICENSEE may use the LICENSOR's name and the original PRODUCT name for truthful attribution, identification, and reference.
+
+The LICENSEE shall not:
+
+a. Represent an unofficial DERIVATIVE WORK as an official release.
+
+b. Impersonate the LICENSOR.
+
+c. Falsely imply sponsorship, partnership, endorsement, or affiliation.
+
+d. Register confusingly similar trademarks or domain names for the purpose of impersonating or misrepresenting the PRODUCT or LICENSOR.
+
+e. Use protected branding to facilitate unauthorized commercialization.
+
+Modified versions must be distinguishable from official releases.
+
+Nothing in this section restricts trademark uses independently permitted by applicable law.
+
+Section 11. Redistribution
+
+The LICENSEE may redistribute the PRODUCT and DERIVATIVE WORKS without charge, provided that:
+
+a. This License accompanies every distribution.
+
+b. All required copyright and attribution notices remain intact.
+
+c. Corresponding SOURCE CODE is freely available as required by Section 7.
+
+d. Recipients receive the rights granted under this License directly from the applicable rights holders.
+
+e. No additional restrictions are imposed that interfere with recipients' exercise of those rights.
+
+f. Redistribution does not constitute prohibited commercialization.
+
+The LICENSEE may distribute the PRODUCT through public repositories, community websites, educational resources, free software collections, and other noncommercial distribution channels.
+
+Section 12. Third-Party Components
+
+The PRODUCT may contain third-party libraries, dependencies, frameworks, fonts, icons, assets, or other components governed by separate licenses.
+
+Such components remain subject to their respective licensing terms.
+
+Nothing in this License overrides, replaces, or restricts rights independently granted under an applicable third-party license.
+
+The LICENSEE must comply with all applicable third-party licensing requirements.
+
+Where third-party components are independently available under licenses permitting commercial use, this License does not restrict the independent exercise of those permissions.
+
+Section 13. Contributions
+
+Contributions to the PRODUCT are voluntary.
+
+Unless otherwise expressly agreed in writing, a contributor submitting material for inclusion in the PRODUCT grants the LICENSOR and recipients a worldwide, royalty-free, non-exclusive license to use, reproduce, modify, and distribute that contribution under this License.
+
+Contributors retain ownership of their original contributions unless ownership is separately transferred through a valid written agreement.
+
+By submitting a contribution, the contributor represents that it has sufficient rights to grant these permissions.
+
+The LICENSOR is not obligated to accept, maintain, publish, or incorporate any contribution.
+
+Section 14. Patent Rights
+
+To the extent the LICENSOR controls patent claims necessarily infringed by exercising the rights expressly granted under this License, the LICENSOR grants the LICENSEE a worldwide, royalty-free, non-exclusive patent license limited to those permitted activities.
+
+No patent rights are granted for activities prohibited by this License or for unrelated products, technologies, or combinations.
+
+Section 15. Separate Commercial Authorization
+
+The LICENSOR may, at its discretion and within the scope of its lawful rights, grant separate written authorization for activities otherwise prohibited by this License.
+
+Any such authorization must expressly identify the permitted activities and applicable conditions.
+
+The absence of a response from the LICENSOR does not constitute authorization.
+
+No commercial rights arise through implication, prior communication, public availability of SOURCE CODE, or the LICENSEE's modification of the PRODUCT.
+
+Section 16. No Registration or Licensing Fees
+
+The LICENSEE is not required by this License to:
+
+a. Pay a licensing fee for permitted use.
+
+b. Create an account.
+
+c. Register the PRODUCT.
+
+d. Obtain an activation key.
+
+e. Report ordinary usage to the LICENSOR.
+
+f. Request individual permission for activities expressly authorized by this License.
+
+The rights granted under this License are available to all LICENSEES who comply with its terms.
+
+Section 17. User Data and Generated Content
+
+This License does not grant the LICENSOR ownership of the LICENSEE's personal information, databases, documents, files, records, or other data processed using the PRODUCT.
+
+The LICENSEE retains whatever rights it lawfully holds in such information.
+
+The use of the PRODUCT does not, by itself, require the LICENSEE to license independently created data, documents, or outputs under this License.
+
+This provision does not exempt outputs that reproduce copyright-protected portions of the PRODUCT from applicable licensing requirements.
+
+Section 18. Disclaimer of Warranty
+
+THE PRODUCT IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR AND CONTRIBUTORS DISCLAIM ALL WARRANTIES, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ACCURACY, RELIABILITY, SECURITY, AVAILABILITY, AND PERFORMANCE.
+
+THE LICENSOR DOES NOT WARRANT THAT THE PRODUCT WILL OPERATE WITHOUT INTERRUPTION, ERROR, DEFECT, SECURITY VULNERABILITY, OR LOSS OF DATA.
+
+THE LICENSEE ASSUMES RESPONSIBILITY FOR EVALUATING THE PRODUCT'S SUITABILITY, MAINTAINING APPROPRIATE BACKUPS, AND DETERMINING WHETHER THE PRODUCT MEETS THE LICENSEE'S REQUIREMENTS.
+
+Section 19. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR, COPYRIGHT_HOLDER, AND CONTRIBUTORS SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES ARISING FROM OR RELATED TO THE PRODUCT OR ITS USE.
+
+THIS LIMITATION INCLUDES, WITHOUT LIMITATION, LOSS OF DATA, LOSS OF PROFITS, BUSINESS INTERRUPTION, SYSTEM FAILURE, SECURITY INCIDENTS, LOSS OF GOODWILL, AND OTHER ECONOMIC OR NON-ECONOMIC DAMAGES.
+
+THIS LIMITATION APPLIES REGARDLESS OF THE LEGAL THEORY ASSERTED AND WHETHER OR NOT THE LICENSOR WAS ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+NOTHING IN THIS LICENSE EXCLUDES OR LIMITS LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED.
+
+Section 20. Termination and Reinstatement
+
+The rights granted to the LICENSEE under this License automatically terminate upon a material violation of its terms.
+
+Upon termination, the LICENSEE must cease activities that require authorization under this License, including unauthorized use, commercialization, and distribution.
+
+If the LICENSEE corrects its first material violation within thirty calendar days after receiving written notice from the LICENSOR, its rights under this License are automatically reinstated, unless otherwise prohibited by applicable law.
+
+Subsequent violations may require express written reinstatement by the LICENSOR.
+
+Termination does not affect the rights of downstream recipients who independently remain in compliance with this License.
+
+Provisions concerning ownership, attribution, disclaimers, liability, enforcement, and other matters intended to survive termination shall remain effective.
+
+Section 21. Enforcement
+
+The LICENSOR reserves the right, within the scope of its lawful intellectual property rights, to enforce the terms of this License.
+
+Unauthorized activities may constitute copyright infringement, breach of license, trademark infringement, or other violations of applicable law.
+
+Available remedies may include injunctive relief, damages, recovery of unlawfully obtained profits, and other remedies permitted by applicable law.
+
+Failure to enforce a particular provision does not constitute a permanent waiver of that provision or any other rights.
+
+Section 22. License Versions
+
+The LICENSOR may publish revised versions of this License.
+
+Each revised version shall be identified by a distinct version number.
+
+The publication of a revised License does not automatically alter the rights or obligations applicable to copies of the PRODUCT previously released under an earlier version.
+
+The LICENSEE may exercise rights under the License version accompanying the applicable release of the PRODUCT unless the LICENSOR expressly authorizes another version.
+
+Section 23. Severability
+
+If any provision of this License is determined to be invalid, unlawful, or unenforceable, the remaining provisions shall continue in full force and effect to the maximum extent permitted by applicable law.
+
+Any affected provision shall be interpreted or limited only to the extent necessary to preserve its lawful and enforceable purpose.
+
+Section 24. Acceptance
+
+The LICENSEE is not required to sign this License.
+
+By exercising permissions that would otherwise require authorization from the applicable intellectual property rights holder, the LICENSEE accepts the applicable conditions of this License.
+
+Nothing in this License restricts activities independently permitted by applicable law without authorization.
+
+Section 25. Entire License
+
+This License constitutes the complete statement of the permissions, conditions, and restrictions granted by the LICENSOR for the PRODUCT, except where separate written authorization or applicable third-party licensing terms provide otherwise.
+
+No verbal representation, unofficial statement, or unauthorized modification of this License shall expand the permissions granted by the LICENSOR.
+
+Section 26. License Inquiries
+
+Questions concerning this License, attribution requirements, distribution permissions, or requests for separate authorization should be directed to the LICENSOR through https://OpenTechnologyMovement.org.
+
+END OF LICENSE

@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Explore. Design. Export.
+A local database workspace in a single HTML file.
+
+00:00:03.000 --> 00:00:08.000
+Open Your Database File
+Nine database engines, plus CSV, JSON, and Excel.
+
+00:00:08.000 --> 00:00:11.000
+Browse Records
+Open a populated table and inspect its columns and rows.
+
+00:00:11.000 --> 00:00:14.000
+Page Through Results
+Move to the next set of records in Explorer.
+
+00:00:14.000 --> 00:00:20.000
+Build Queries Visually
+Follow joins between the source tables of a saved query.
+
+00:00:20.000 --> 00:00:28.000
+Five Million SQLite Orders
+670.5 ms median file open · 1.0 ms median 50-row read.
+
+00:00:28.000 --> 00:00:34.000
+Choose an Export Destination
+Review selected objects and destination format support.
+
+00:00:34.000 --> 00:00:39.000
+Check Offline Protections
+Run the built-in check from the Security panel.
+
+00:00:39.000 --> 00:00:45.000
+Get Local Database Studio
+Download the standalone HTML at LocalDatabaseStudio.com.
