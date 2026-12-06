@@ -1,4 +1,19 @@
 'use strict';
+const walkthrough = document.querySelector('#demo video');
+const motion = document.querySelector('[data-motion]');
+const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+document.querySelector('[data-watch-demo]')?.addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  motion?.pause();
+  walkthrough?.play().catch(() => {});
+});
+if (motion) {
+  if (!motionPreference.matches) motion.play().catch(() => {});
+  motionPreference.addEventListener('change', event => {
+    if (event.matches) motion.pause();
+  });
+}
+
 const dialog = document.querySelector('.lightbox');
 const links = Array.from(document.querySelectorAll('[data-gallery] a'));
 const preview = document.querySelector('#preview-image');

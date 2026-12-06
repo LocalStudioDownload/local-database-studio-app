@@ -27,17 +27,17 @@ The December 6 benchmark used a 731 MiB SQLite fixture. Median open time was **6
 | Engine or Format | Common Inputs |
 | --- | --- |
 | [Microsoft SQL Server](https://localstudiodownload.github.io/sql-server/) | MDF, BAK, BACPAC, DACPAC |
-| [SQLite](https://localstudiodownload.github.io/sqlite/) | SQLite, SQLite3, DB |
-| [PostgreSQL](https://localstudiodownload.github.io/postgresql/) | Plain SQL dumps |
-| [MySQL](https://localstudiodownload.github.io/mysql/) | SQL dumps |
-| [MariaDB](https://localstudiodownload.github.io/mariadb/) | SQL dumps |
-| [Oracle Database](https://localstudiodownload.github.io/oracle/) | SQL and DDL scripts |
-| [Microsoft Access](https://localstudiodownload.github.io/microsoft-access/) | MDB, ACCDB |
-| [DuckDB](https://localstudiodownload.github.io/duckdb/) | DuckDB and Parquet |
+| [PostgreSQL](https://localstudiodownload.github.io/postgresql/) | Plain SQL Dumps |
+| [MySQL](https://localstudiodownload.github.io/mysql/) | SQL Dumps |
+| [MariaDB](https://localstudiodownload.github.io/mariadb/) | SQL Dumps |
+| [Oracle Database](https://localstudiodownload.github.io/oracle/) | SQL and DDL Scripts |
 | [MongoDB](https://localstudiodownload.github.io/mongodb/) | BSON and Extended JSON |
-| [CSV and TSV](https://localstudiodownload.github.io/csv/) | Delimited files |
+| [Microsoft Access](https://localstudiodownload.github.io/microsoft-access/) | MDB, ACCDB |
+| [SQLite](https://localstudiodownload.github.io/sqlite/) | SQLite, SQLite3, DB |
+| [DuckDB](https://localstudiodownload.github.io/duckdb/) | DuckDB and Parquet |
+| [CSV and TSV](https://localstudiodownload.github.io/csv/) | Delimited Files |
 | [JSON](https://localstudiodownload.github.io/json/) | JSON and JSON Lines |
-| [Microsoft Excel](https://localstudiodownload.github.io/excel/) | XLSX workbooks |
+| [Microsoft Excel](https://localstudiodownload.github.io/excel/) | XLSX Workbooks |
 
 ## Get Started
 
