@@ -1,0 +1,3 @@
+# Count the published static pages and their first-party interaction code.
+docs/**/*.html -linguist-documentation linguist-detectable
+docs/gallery.js -linguist-documentation linguist-detectable
